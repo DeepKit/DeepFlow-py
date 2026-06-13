@@ -2,7 +2,7 @@
 
 > ODD-min AI Workflow Engine — make AI accountable, auditable, and governable.
 >
-> The Python implementation of [DeepFlow (UniFlow)](https://github.com/fuyi4it/DeepFlow), grounded in [ODD (Output-Driven Development)](https://doi.org/10.5281/zenodo.20024964) methodology.
+> The Python implementation of DeepFlow, grounded in [ODD (Output-Driven Development)](https://doi.org/10.5281/zenodo.20024964) methodology. Part of the [DeepKit](https://github.com/DeepKit) ecosystem.
 
 ---
 
